@@ -2,17 +2,6 @@
 
 A comprehensive event booking platform that allows multiple vendors to create, manage, and sell tickets for their events, while users can browse and book these events.
 
-## Features
-
-### Frontend (Next.js)
-- **Landing Page**: Display featured events with basic details
-- **Event Details Page**: Full event information with Static Generation (SSG) and ISR
-- **Search & Filter Page**: Search by title, vendor, date range, and filter by category/location
-- **User Authentication**: Custom JWT-based sign up, login, logout
-- **User Dashboard**: View and manage personal bookings
-- **Vendor Dashboard**: Create, edit, delete events and view bookings
-- **Admin Dashboard**: Manage users, vendors, and moderate events
-
 ### Backend (NestJS)
 - **Authentication APIs**: Register, login, and JWT handling
 - **CRUD APIs**: Users, Vendors, Events, Bookings
@@ -30,14 +19,6 @@ A comprehensive event booking platform that allows multiple vendors to create, m
 - **Documentation**: Swagger/OpenAPI
 - **Email**: Nodemailer
 - **Testing**: Jest
-
-### Frontend
-- **Framework**: Next.js 15 with App Router
-- **Styling**: Tailwind CSS
-- **State Management**: React Query + Redux Toolkit
-- **Forms**: React Hook Form with Zod validation
-- **Icons**: Lucide React
-- **Date Handling**: date-fns
 
 ## Prerequisites
 
@@ -94,10 +75,7 @@ FRONTEND_URL=http://localhost:5500
 # Create database
 createdb mveb_db
 
-# Run migrations (if using TypeORM migrations)
-npm run migration:run
-
-# Or seed the database with sample data
+# Seed the database with sample data
 npm run seed
 ```
 
